@@ -163,4 +163,4 @@ nada" cuando en realidad nunca reinició.
 
 ---
 
-*Free Fire · Actualizado 2026-12-24 · Compartido bajo licencia MIT*
+*Free Fire · Actualizado 2026-12-25 · Compartido bajo licencia MIT*
